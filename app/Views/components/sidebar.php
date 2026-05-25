@@ -25,7 +25,9 @@ if (session()->get('role') == 'admin') {
                 <span>Produk</span>
             </a>
         </li><!-- End Produk Nav --> 
-
+<?php
+}
+?>
         <!-- munculkan menu profile -->    
          <li class="nav-item">
     <a class="nav-link <?php echo (uri_string() == 'profile') ? "" : "collapsed" ?>" href="<?= base_url('profile') ?>">
@@ -33,9 +35,21 @@ if (session()->get('role') == 'admin') {
         <i class="bi bi-person"></i> <span>Profile</span>
     </a>
         </li><!-- End Profile Nav --> 
-<?php
-}
-?>
+
+
+        <li class="nav-item">
+            <a class="nav-link <?php echo (uri_string() == 'faq') ? "" : "collapsed" ?>" href="<?= base_url('faq') ?>">
+                <i class="bi bi-question-square"></i> 
+                <span>FAQ</span>
+            </a>
+        </li><li class="nav-item">
+            <a class="nav-link <?php echo (uri_string() == 'contact') ? "" : "collapsed" ?>" href="<?= base_url('contact') ?>">
+                <i class="bi bi-envelope"></i> 
+                <span>Contact</span>
+            </a>
     </ul>
+
+   
+
 
 </aside><!-- End Sidebar-->
